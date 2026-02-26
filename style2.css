@@ -1,0 +1,119 @@
+/* général et police */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins');
+@import url('https://fonts.googleapis.com/css2?family=Oswald');
+html{font-family: Poppins; font-size: 100%;}
+body {height: 100%; width: 100%;  margin : auto; font-size: 0.8em; font-family: Poppins;}
+h1 { text-align: center; padding-top: 30px; font-size: 3em; font-family: Poppins; margin-top: 0px;}
+h2 { font-size: 1.3em; font-family: Poppins;}
+p {font-family: Poppins; font-size:1.1em;}
+
+/* mise en page*/
+
+section
+{
+padding: 6px;
+text-align: center;
+background: #940a0a;
+background: linear-gradient(0deg,rgba(148, 10, 10, 1) 0%, rgba(221, 3, 3, 1) 100%);
+}
+
+img
+{
+display: block;
+margin: auto;
+border-radius: 6px;
+padding: 5px;
+border: 8px solid #B90707;
+}
+
+header 
+{
+position: relative; width: 100%; height: 300px;
+background-image: url(image/Bann.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+footer
+{
+width: 100%; height: 150px;
+text-align: center; line-height: 100px;
+background-image: url(image/Foot.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+/* class et id */
+
+#center {
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.titre
+{
+padding-top: 100px;
+text-shadow: 0px 0px 6px rgba(66, 77, 90, 1);
+font-family: Oswald;
+color: white;
+text-decoration: none;
+font-size: 5em;
+}
+
+.parent
+{
+width: 70%;
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+grid-template-rows: repeat(5, 1fr);
+gap: 0px;
+border-radius: 6px; margin: 12px; padding: 20px;
+text-align: justify; background-color: #F4F4F4;
+-webkit-box-shadow: 0px 4px 10px 5px rgba(54,0,0,0.67); 
+box-shadow: 0px 4px 10px 5px rgba(54,0,0,0.67);
+}
+    
+.div1
+{
+grid-column: span 3 / span 3;
+grid-row: span 5 / span 5;
+}
+
+.div2
+{
+grid-column: span 2 / span 2;
+grid-row: span 5 / span 5;
+grid-column-start: 4;
+}
+        
+
+/* menu de navigation */
+
+nav{position: absolute; left: 10%; bottom: -1px;}
+ul {list-style-type:none; margin:0; padding: 0;}
+li
+{
+display: inline-block; width: 200px; min-height : 30px;
+border-radius: 6px 6px 0px 0px; margin: 0px 2px; padding: 0.5em;
+text-align: center;
+background-color: #940A0A;
+font-size: 1.2em;
+transition: background-color 0.5s;
+transition: transform 0.5s;
+}
+li:hover
+{
+background-color: #B90707;
+transform: scale(1.05);
+}
+li.active {background-color: #DD0303; border-bottom : 1px solid #DD0303;}
+li.active a{color: white; font-variant: bold;}
+a.menu {text-decoration: none; color: white; display: inline-block; padding: 5px}
+
+
+
+
+
+
