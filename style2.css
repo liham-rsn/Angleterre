@@ -25,6 +25,12 @@ margin: auto;
 border-radius: 6px;
 padding: 5px;
 border: 8px solid #B90707;
+transition: transform 0.5s;
+}
+
+img:hover
+{
+transform: scale(2.0);
 }
 
 header 
